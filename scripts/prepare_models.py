@@ -9,7 +9,7 @@ from app.model_files import ROOT, model_spec, valid_file, verified_model_dir
 def prepare(kind: str) -> None:
     spec = model_spec(kind)
     directory = ROOT / "models" / spec["directory"]
-    directory.mkdir(exist_ok=True, mode=0o700)
+    directory.mkdir(parents=True, exist_ok=True, mode=0o700)
     if directory.is_symlink():
         raise RuntimeError("Model directory must not be symlinked")
     for item in spec["files"]:
