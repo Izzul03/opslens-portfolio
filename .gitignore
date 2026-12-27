@@ -1,0 +1,13 @@
+.venv/
+models/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.partial
+.env*
+.DS_Store
+artifacts/public-browser/
+tests/test_opslens.py
+scripts/browser_check.cjs
+scripts/browser_check.py
+scripts/evaluate.py

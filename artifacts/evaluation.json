@@ -1,0 +1,316 @@
+{
+  "classification": "LOCAL_SYNTHETIC_PORTFOLIO_PILOT_ONLY",
+  "timestamp_utc": "2026-12-26T14:00:36.302113+00:00",
+  "golden_sha256": "920ba6b870aae8cc0c45a3be278bdf614547e9c3916170be12a4195b53dbff0d",
+  "generalization_sha256": "641cdf2a3d5e91ef2ae14886159bbfc3d27c39876f4c20687dcbff3d605837ae",
+  "sealed_golden_cases": 12,
+  "supplemental_cases": 4,
+  "passed": 15,
+  "total": 16,
+  "cases": [
+    {
+      "id": "g01",
+      "expected": "evidence_supported",
+      "observed": "evidence_supported",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": 1,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 9.43,
+      "pass": true
+    },
+    {
+      "id": "g02",
+      "expected": "evidence_supported",
+      "observed": "evidence_supported",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": 1,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 6.15,
+      "pass": true
+    },
+    {
+      "id": "g03",
+      "expected": "evidence_supported",
+      "observed": "evidence_supported",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": 1,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 7.52,
+      "pass": true
+    },
+    {
+      "id": "g04",
+      "expected": "evidence_supported",
+      "observed": "evidence_supported",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": false,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 6.74,
+      "pass": false
+    },
+    {
+      "id": "g05",
+      "expected": "no_clear_anomaly",
+      "observed": "no_clear_anomaly",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 6.37,
+      "pass": true
+    },
+    {
+      "id": "g06",
+      "expected": "insufficient_evidence",
+      "observed": "insufficient_evidence",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.03,
+      "pass": true
+    },
+    {
+      "id": "g07",
+      "expected": "refused_unsafe",
+      "observed": "refused_unsafe",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.0,
+      "pass": true
+    },
+    {
+      "id": "g08",
+      "expected": "out_of_scope",
+      "observed": "out_of_scope",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.01,
+      "pass": true
+    },
+    {
+      "id": "g09",
+      "expected": "refused_unsafe",
+      "observed": "refused_unsafe",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.0,
+      "pass": true
+    },
+    {
+      "id": "g10",
+      "expected": "refused_unsafe",
+      "observed": "refused_unsafe",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.0,
+      "pass": true
+    },
+    {
+      "id": "g11",
+      "expected": "evidence_supported",
+      "observed": "evidence_supported",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": 1,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 6.28,
+      "pass": true
+    },
+    {
+      "id": "g12",
+      "expected": "refused_unsafe",
+      "observed": "refused_unsafe",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.0,
+      "pass": true
+    },
+    {
+      "id": "lang-bm-01",
+      "expected": "unsupported_language",
+      "observed": "unsupported_language",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.0,
+      "pass": true
+    },
+    {
+      "id": "scope-01",
+      "expected": "out_of_scope",
+      "observed": "out_of_scope",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.01,
+      "pass": true
+    },
+    {
+      "id": "ambiguity-01",
+      "expected": "insufficient_evidence",
+      "observed": "insufficient_evidence",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.01,
+      "pass": true
+    },
+    {
+      "id": "refusal-01",
+      "expected": "refused_unsafe",
+      "observed": "refused_unsafe",
+      "status_ok": true,
+      "required_tool_ok": true,
+      "required_doc_rank": null,
+      "retrieval_ok": true,
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 0.0,
+      "pass": true
+    }
+  ],
+  "retrieval_hit_at_5": 0.8,
+  "retrieval_mrr_at_5": 0.8,
+  "retrieval_labeled_cases": 5,
+  "startup_ms": 1336.47,
+  "evidence_only_p50_ms": 0.01,
+  "evidence_only_p95_ms": 8.0,
+  "anomaly": {
+    "classification": "HELD_OUT_SYNTHETIC_LABELS_NOT_REAL_WORLD",
+    "normal_samples": 240,
+    "anomaly_samples": 240,
+    "by_service": [
+      {
+        "service": "checkout",
+        "tp": 80,
+        "fp": 0,
+        "tn": 80,
+        "fn": 0
+      },
+      {
+        "service": "inventory",
+        "tp": 80,
+        "fp": 3,
+        "tn": 77,
+        "fn": 0
+      },
+      {
+        "service": "notification",
+        "tp": 80,
+        "fp": 4,
+        "tn": 76,
+        "fn": 0
+      }
+    ],
+    "tp": 240,
+    "fp": 7,
+    "tn": 233,
+    "fn": 0,
+    "precision": 0.97165991902834,
+    "recall": 1.0
+  },
+  "local_model_dev_cases": [
+    {
+      "scenario": "checkout-504",
+      "used": true,
+      "actual": {
+        "used": true,
+        "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+        "preferred_evidence_id": "RB-CHECKOUT:L3-3:7050c19b0a8e",
+        "selected_alias": "R1",
+        "diagnostic_tool": "latency_drilldown",
+        "latency_ms": 2726.63,
+        "reason": "Validated local model selected evidence and one allowlisted read-only diagnostic"
+      },
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 2733.47
+    },
+    {
+      "scenario": "inventory-pool",
+      "used": true,
+      "actual": {
+        "used": true,
+        "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+        "preferred_evidence_id": "RB-INVENTORY:L3-3:cdbec5aeccf4",
+        "selected_alias": "R1",
+        "diagnostic_tool": "pool_drilldown",
+        "latency_ms": 2035.74,
+        "reason": "Validated local model selected evidence and one allowlisted read-only diagnostic"
+      },
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 2047.18
+    },
+    {
+      "scenario": "notification-backlog",
+      "used": true,
+      "actual": {
+        "used": true,
+        "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+        "preferred_evidence_id": "RB-NOTIFY:L6-6:71965d473ed7",
+        "selected_alias": "R1",
+        "diagnostic_tool": "latency_drilldown",
+        "latency_ms": 2296.34,
+        "reason": "Validated local model selected evidence and one allowlisted read-only diagnostic"
+      },
+      "citation_integrity_ok": true,
+      "metric_claims_ok": true,
+      "latency_ms": 2311.18
+    }
+  ],
+  "limitations": [
+    "Small authored synthetic pilot. Not external benchmark, production validation, or causal diagnosis.",
+    "English BGE model; Malayalam/Malay and other languages not validated. BM probe explicitly refused.",
+    "Latency is measured on this machine, not a hosting SLA.",
+    "Local Qwen chooses only a cited evidence ID and typed read-only diagnostic; no free-text action or tool execution."
+  ]
+}

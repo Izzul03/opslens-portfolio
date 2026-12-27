@@ -1,0 +1,7 @@
+[
+ {"id":"checkout-504","title":"Checkout timeout investigation","service":"checkout","start":"2026-08-11T09:00:00Z","summary":"A synthetic checkout incident for evidence-driven analysis.","pattern":"checkout","seed":101},
+ {"id":"inventory-pool","title":"Inventory database pressure","service":"inventory","start":"2026-08-12T09:00:00Z","summary":"A synthetic inventory incident with service metrics and structured logs.","pattern":"pool","seed":202},
+ {"id":"notification-backlog","title":"Notification worker backlog","service":"notification","start":"2026-08-13T09:00:00Z","summary":"A synthetic worker incident with queue and retry signals.","pattern":"queue","seed":303},
+ {"id":"healthy","title":"Routine service review","service":"checkout","start":"2026-08-14T09:00:00Z","summary":"A synthetic control case; check evidence rather than assuming a fault.","pattern":"normal","seed":404},
+ {"id":"missing-data","title":"Telemetry unavailable","service":"inventory","start":"2026-08-15T09:00:00Z","summary":"A synthetic data-quality exercise.","pattern":"missing","seed":505}
+]

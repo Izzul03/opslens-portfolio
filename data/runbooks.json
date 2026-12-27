@@ -1,0 +1,10 @@
+[
+  {"file":"checkout-timeout.md","id":"RB-CHECKOUT","service":"checkout","source_refs":["https://opentelemetry.io/docs/concepts/signals/traces/","https://opentelemetry.io/docs/concepts/signals/metrics/"]},
+  {"file":"inventory-pool.md","id":"RB-INVENTORY","service":"inventory","source_refs":["https://opentelemetry.io/docs/concepts/signals/metrics/","https://opentelemetry.io/docs/concepts/signals/logs/"]},
+  {"file":"worker-backlog.md","id":"RB-NOTIFY","service":"notification","source_refs":["https://opentelemetry.io/docs/concepts/signals/metrics/","https://opentelemetry.io/docs/concepts/signals/logs/"]},
+  {"file":"deployment-review.md","id":"RB-DEPLOY","service":"all","source_refs":["https://opentelemetry.io/docs/concepts/signals/","https://opentelemetry.io/docs/concepts/signals/traces/"]},
+  {"file":"healthy-window.md","id":"RB-HEALTH","service":"all","source_refs":["https://opentelemetry.io/docs/concepts/signals/metrics/"]},
+  {"file":"telemetry-integrity.md","id":"RB-TELEMETRY","service":"all","source_refs":["https://opentelemetry.io/docs/concepts/signals/","https://opentelemetry.io/docs/concepts/signals/logs/"]},
+  {"file":"error-rate.md","id":"RB-ERROR","service":"all","source_refs":["https://opentelemetry.io/docs/concepts/signals/metrics/","https://fastapi.tiangolo.com/tutorial/handling-errors/"]},
+  {"file":"latency.md","id":"RB-LATENCY","service":"all","source_refs":["https://opentelemetry.io/docs/concepts/signals/metrics/","https://opentelemetry.io/docs/concepts/signals/traces/"]}
+]

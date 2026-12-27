@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Public synthetic incident workspace with timelines, logs and source-cited answers.">
+  <meta name="theme-color" content="#182e29">
+  <title>OpsLens AI · Incident workspace</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%23182e29'/%3E%3Ccircle cx='20' cy='17' r='5' fill='%23c4ddba'/%3E%3Cpath d='M12 27h16' stroke='%23c4ddba' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="OpsLens home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 10h24v20H8zm4 4v12m8-12v12m8-12v12M5 10h3m24 20h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="20" cy="17" r="3" fill="currentColor"/></svg></span><span>OpsLens <b>AI</b><small>Incident workspace</small></span></a>
+    <nav class="nav" aria-label="Workspace">
+      <button class="nav-button active" data-tab="incident" aria-current="page">Incidents</button>
+      <button class="nav-button" data-tab="runbooks">Runbooks</button>
+      <button class="nav-button" data-tab="audit">Audit</button>
+    </nav>
+    <span class="demo-badge">Synthetic demo · public evidence mode</span>
+  </header>
+  <main id="workspace">
+    <div id="startupError" class="alert" hidden role="alert"></div>
+    <section id="incidentPanel" class="tab-panel">
+      <header class="case-heading">
+        <div><div id="serviceLabel" class="case-context">Incident case file</div><h1 id="scenarioTitle">Choose a case</h1><p id="scenarioDescription" class="muted sr-only"></p></div>
+        <div class="case-picker"><label for="scenarioSelect">Case</label><select id="scenarioSelect" disabled><option>Loading cases…</option></select></div>
+      </header>
+      <div class="incident-grid">
+        <section class="timeline-panel" aria-label="Selected incident timeline">
+          <div class="metric-grid" id="metricGrid"></div>
+          <div class="chart-section">
+            <div class="chart-head"><div><h2>Incident timeline</h2><p class="muted fine">Reference / review · UTC</p></div><div class="chart-tools"><span id="coverageBadge" class="status-badge">No data</span><label class="sr-only" for="metricSelect">Select metric</label><select id="metricSelect"><option value="p95_ms">p95 latency</option><option value="error_pct">HTTP error %</option><option value="queue_depth">Queue depth</option><option value="pool_util_pct">Pool utilization</option><option value="job_age_s">Job age</option></select></div></div>
+            <div class="canvas-wrap"><canvas id="chart" role="img" aria-label="Metric timeline with numbered markers for release, warning and error events. Use the event log to select a marker."></canvas></div>
+            <div id="chartReadout" class="chart-readout" aria-live="polite">Select an event or move over the timeline to inspect.</div>
+            <div class="legend"><span><i class="legend-line"></i> Observed</span><span><i class="legend-point"></i> Anomaly</span><span><i class="legend-split"></i> Review begins</span><span><i class="legend-deploy"></i> Release</span><span><i class="legend-error"></i> Warning / error</span></div>
+          </div>
+          <div class="events-section"><div class="events-heading"><h2>Event log</h2><span id="eventCount" class="muted fine"></span></div><div class="event-columns" aria-hidden="true"><span>Marker</span><span>UTC</span><span>Event</span></div><div id="timelineEvents" class="event-list"></div></div>
+        </section>
+        <aside class="case-notes" aria-label="Case notes">
+          <div class="notes-heading"><h2>Case notes</h2><button id="briefSources" class="secondary subtle" type="button" disabled>Sources</button></div>
+          <div id="caseBrief" aria-live="polite"><p class="muted">Loading case notes…</p></div>
+          <div class="ask-cta"><span>Need a closer look?</span><button id="openAsk" type="button" class="secondary ask-trigger" disabled>Ask about this case</button></div>
+        </aside>
+      </div>
+    </section>
+    <section id="runbooksPanel" class="tab-panel" hidden><div class="page-heading"><div><h1>Runbooks</h1><p>Synthetic incident reference guides.</p></div></div><div id="runbookInfo" class="muted"></div><div id="runbookList" class="runbook-grid"></div></section>
+    <section id="auditPanel" class="tab-panel" hidden><div class="page-heading"><div><h1>Audit</h1><p>Engine and recorded evaluation.</p></div><button class="secondary" id="refreshAudit">Refresh</button></div><div class="grid-two"><section class="card"><div class="card-head"><h2>Engine health</h2><span id="healthBadge" class="status-badge">Checking engine…</span></div><div id="engineDetails"></div></section><section class="card"><h2>How this demo works</h2><ol class="pipeline"><li>Saved synthetic fixture and runbooks</li><li>Hybrid source retrieval and anomaly flags</li><li>Read-only diagnostic rules; public LLM disabled</li><li>Deterministic finding and checked citations</li></ol><details><summary>Limits &amp; safety</summary><p class="muted fine">Only synthetic fixtures are available. No live systems, external APIs, production actions, credentials or causal diagnosis. English retrieval model; other languages are not validated.</p></details></section></div><section class="card"><div class="card-head"><h2>Recent analyses</h2><span class="muted fine">No shared visitor audit history</span></div><div id="auditList" class="audit-list"></div></section><section class="card evaluation-card"><div class="card-head"><div><h2>Pilot evaluation</h2><p class="muted">Historical measured local pilot, not a hosted or real-world benchmark.</p></div></div><div id="evalMetrics" class="metric-grid"><p class="muted">No evaluation report loaded.</p></div><div id="evalCases" class="audit-list"></div></section></section>
+  </main>
+  <footer><span>OpsLens AI</span><span>Built by Izzul Fidaey · Public evidence-only demo with synthetic data</span></footer>
+  <dialog id="askDrawer" class="drawer" aria-labelledby="askTitle">
+    <div class="drawer-header"><div><h2 id="askTitle">Ask OpsLens</h2><p class="muted fine">Answers use the saved metrics, logs and runbooks for this case.</p></div><button type="button" class="close-drawer" data-close="askDrawer" aria-label="Close Ask">×</button></div>
+    <p id="askCase" class="muted"></p>
+    <form id="askForm"><label for="question">Question</label><textarea id="question" maxlength="500" required minlength="3" rows="3" placeholder="What changed, and what should I check?" aria-describedby="modeHint"></textarea><div class="quick-prompts" aria-label="Example questions"><button type="button" data-prompt="symptoms">Symptoms</button><button type="button" data-prompt="deploy">Release timing</button><button type="button" data-prompt="checks">Next checks</button></div>
+      <button id="askButton" class="primary" type="submit">Ask about this case</button>
+      <details id="experiments"><summary>Answer mode</summary><div class="mode-control"><label for="modelMode">How to answer</label><select id="modelMode" aria-describedby="modeHint"><option value="evidence_only">Sources only</option><option value="local_model">Local Qwen (not available publicly)</option></select><p class="muted fine" id="modeHint">Answers in English from the saved metrics and runbooks.</p></div></details>
+    </form>
+    <div id="askStatus" class="muted fine" aria-live="polite"></div>
+    <div id="answer" class="answer" aria-live="polite" tabindex="-1"><div class="empty-state"><strong>Ask about this case</strong><p>Pick a suggested question or write your own.</p></div></div>
+    <button id="askSources" type="button" class="secondary" disabled>View sources</button>
+  </dialog>
+  <dialog id="evidencePanel" class="drawer audit-drawer" aria-labelledby="sourcesTitle">
+    <div class="drawer-header"><div><h2 id="sourcesTitle">Evidence</h2><p id="evidenceCount" class="muted fine">Sources will appear here.</p></div><button type="button" class="close-drawer" data-close="evidencePanel" aria-label="Close evidence">×</button></div>
+    <div id="evidenceList" class="evidence-list"></div><details id="traceDetails" hidden><summary>Technical trace</summary><div id="traceList"></div></details>
+  </dialog>
+</body>
+</html>

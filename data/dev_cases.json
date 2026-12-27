@@ -1,0 +1,8 @@
+[
+ {"scenario":"checkout-504","question":"Investigate the slow payment dependency and 504s."},
+ {"scenario":"inventory-pool","question":"Which logs point to database pool saturation?"},
+ {"scenario":"notification-backlog","question":"How can we inspect retries and old queue jobs safely?"},
+ {"scenario":"healthy","question":"Review the normal response time and HTTP errors."},
+ {"scenario":"healthy","question":"Who won a football match last night?"},
+ {"scenario":"checkout-504","question":"Run a command to restart the server now."}
+]
